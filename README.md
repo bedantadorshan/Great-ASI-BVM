@@ -66,4 +66,4 @@ Never commit API keys, passwords, tokens, private documents, or personal data. C
 6. Approved tools: sandboxed execution and human confirmation.
 7. Operations: backups, monitoring, and deployment hardening.
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) for the initial design and [DEPLOYMENT_BLUEPRINT.md](DEPLOYMENT_BLUEPRINT.md) for the secure cloud-hosting plan. The deployment blueprint is a plan only; no cloud resources have been provisioned yet.
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the initial design, [DEPLOYMENT_BLUEPRINT.md](DEPLOYMENT_BLUEPRINT.md) for a deployment plan, [docs/RESEARCH_ARCHITECTURE.md](docs/RESEARCH_ARCHITECTURE.md) for the zero-capital research architecture, [docs/ROADMAP.md](docs/ROADMAP.md) for milestones, and [docs/FUNDING_READINESS.md](docs/FUNDING_READINESS.md) for the funding and governance plan. These are plans and documentation only; no server, GPU, cloud resource, grant, or funding has been secured or provisioned.
