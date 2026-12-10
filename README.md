@@ -66,4 +66,4 @@ Never commit API keys, passwords, tokens, private documents, or personal data. C
 6. Approved tools: sandboxed execution and human confirmation.
 7. Operations: backups, monitoring, and deployment hardening.
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) for the initial design.
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the initial design and [DEPLOYMENT_BLUEPRINT.md](DEPLOYMENT_BLUEPRINT.md) for the secure cloud-hosting plan. The deployment blueprint is a plan only; no cloud resources have been provisioned yet.
